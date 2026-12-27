@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>btprinter</string>
+	<key>CFBundleIdentifier</key>
+	<string>id.pcmnn.btprinter</string>
+	<key>CFBundleName</key>
+	<string>btprinter</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Pretend to be a Bluetooth thermal printer for POS testing.</string>
+</dict>
+</plist>
