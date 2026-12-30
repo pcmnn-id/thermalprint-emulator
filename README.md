@@ -112,3 +112,7 @@ paper-out and cover-open toggles, and replaying `.bin` files.
 
 This project is not affiliated with Epson or IWARE. Brand names only describe the printer
 behaviour being emulated.
+
+## Credits
+
+Built with [Claude](https://claude.com/claude-code) Opus. Feel free to fork it or just take the idea.

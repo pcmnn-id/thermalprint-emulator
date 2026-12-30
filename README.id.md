@@ -103,3 +103,7 @@ status kertas habis / cover terbuka, replay file `.bin`.
 
 Proyek ini tidak berafiliasi dengan Epson atau IWARE. Nama merek hanya dipakai untuk
 menjelaskan perilaku printer yang ditiru.
+
+## Kredit
+
+Dibuat bersama [Claude](https://claude.com/claude-code) Opus. Silakan di-fork atau ambil idenya saja.
